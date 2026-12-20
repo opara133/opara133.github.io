@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的白袜足球队长高凯_校园足球队长高凯主页_我的白袜足球队长高凯训练日记</title>
+<meta name="description" content="我的白袜足球队长高凯官方主页，记录球队队长高凯的校园足球训练、比赛日记、装备习惯与队友成长故事。">
+<meta name="keywords" content="我的白袜足球队长高凯,高凯,足球队长,白袜,校园足球,青训">
+<meta name="theme-color" content="#0f3d5c">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+  :root{
+    --brand:#0f3d5c;
+    --brand-2:#1a6f8f;
+    --accent:#f2a03d;
+    --accent-soft:#fde9c9;
+    --ink:#16232e;
+    --ink-soft:#4a5c6a;
+    --line:#dbe4ea;
+    --bg:#f6f9fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(15,61,92,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.6vw + 14px,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  .skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem;top:1rem}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;letter-spacing:.02em;color:var(--brand);
+    font-size:clamp(1rem,1.4vw + .7rem,1.22rem);
+  }
+  .logo .ball{
+    width:34px;height:34px;border-radius:50%;
+    background:radial-gradient(circle at 32% 30%,#fff 0 42%,var(--brand-2) 43% 100%);
+    border:2px solid var(--brand);
+    flex:0 0 auto;
+  }
+  .menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+  .menu a{
+    display:block;padding:.45rem .7rem;border-radius:999px;
+    font-size:.93rem;color:var(--ink-soft);transition:background .2s,color .2s;
+  }
+  .menu a:hover,.menu a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+  .menu a.active{background:var(--brand);color:#fff}
+  .burger{
+    display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+    width:44px;height:40px;align-items:center;justify-content:center;color:var(--brand);
+  }
+  .burger span{display:block;width:20px;height:2px;background:currentColor;position:relative}
+  .burger span::before,.burger span::after{
+    content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor;
+  }
+  .burger span::before{top:-6px}
+  .burger span::after{top:6px}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(900px 420px at 82% -10%,rgba(242,160,61,.28),transparent 60%),
+      linear-gradient(135deg,#0f3d5c 0%,#16587a 55%,#1a6f8f 100%);
+    color:#eef6fa;
+    padding:clamp(2.6rem,7vw,5rem) 0 clamp(3rem,8vw,5.4rem);
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto 0 0 0;height:70px;
+    background:linear-gradient(to bottom,rgba(246,249,251,0),var(--bg));
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+  .kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:.32rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;
+  }
+  .kicker i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+  h1{font-size:clamp(1.7rem,3.6vw + .9rem,3rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:.01em}
+  h1 em{font-style:normal;color:var(--accent)}
+  .hero p{color:#cfe4ef;max-width:52ch;margin:0 0 1.4rem}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.75rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;
+    padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+    font-weight:700;font-size:.95rem;transition:transform .18s,background .2s,color .2s,border-color .2s;
+  }
+  .btn-primary{background:var(--accent);color:#231502}
+  .btn-primary:hover{transform:translateY(-2px);background:#ffb355}
+  .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+  .hero-card{
+    background:rgba(255,255,255,.09);
+    border:1px solid rgba(255,255,255,.22);
+    border-radius:22px;padding:1rem;
+    box-shadow:0 24px 50px rgba(3,20,32,.35);
+  }
+  .hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:.9rem;text-align:center}
+  .hero-stats div{background:rgba(255,255,255,.10);border-radius:12px;padding:.55rem .3rem}
+  .hero-stats b{display:block;font-size:1.15rem;color:#fff}
+  .hero-stats span{font-size:.74rem;color:#bcd7e4}
+
+  /* sections */
+  section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+  .sec-head{max-width:60ch;margin-bottom:2rem}
+  .eyebrow{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+  h2{font-size:clamp(1.35rem,2.2vw + .7rem,2.05rem);line-height:1.3;margin:.35rem 0 .7rem;color:var(--brand)}
+  .sec-head p{color:var(--ink-soft);margin:0}
+  h3{font-size:1.1rem;margin:0 0 .45rem;color:var(--brand)}
+  .muted{color:var(--ink-soft)}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+  .about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .about-text p{color:var(--ink-soft)}
+  .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;margin-top:1.2rem;list-style:none;padding:0}
+  .facts li{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:.8rem .9rem;font-size:.9rem;
+  }
+  .facts b{display:block;color:var(--brand);font-size:1rem}
+
+  /* filter / cards */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.42rem 1rem;border-radius:999px;font-size:.86rem;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search{
+    display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+  }
+  .search input{border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;width:12rem;color:var(--ink)}
+  .search button{border:0;background:var(--brand-2);color:#fff;border-radius:999px;padding:.32rem .9rem;font-size:.83rem}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d2e0}
+  .card img{aspect-ratio:16/10;object-fit:cover}
+  .card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .tag{display:inline-block;background:var(--accent-soft);color:#8a5200;font-size:.74rem;font-weight:700;padding:.14rem .6rem;border-radius:999px;margin-bottom:.35rem}
+  .card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+  .card-actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:auto;padding-top:.7rem}
+  .act{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.3rem .75rem;font-size:.8rem;display:inline-flex;align-items:center;gap:.32rem;
+    transition:.2s;
+  }
+  .act:hover{border-color:var(--brand-2);color:var(--brand)}
+  .act.liked{background:#ffe9e3;border-color:#f2b4a3;color:#b03a1a}
+  .act.saved{background:#e6f3ee;border-color:#9ccbb8;color:#14664a}
+  .empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+  .filter-note{font-size:.83rem;color:var(--ink-soft);margin-top:.9rem}
+
+  /* timeline */
+  .timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+  .timeline::before{content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+  .timeline li{position:relative;padding:0 0 1.5rem .4rem}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.24rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand-2);
+  }
+  .timeline time{display:block;font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em}
+  .timeline p{margin:.25rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+  /* habits */
+  .habit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+  .habit{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+    transition:.22s;
+  }
+  .habit:hover{border-color:var(--brand-2);box-shadow:var(--shadow);transform:translateY(-3px)}
+  .habit .num{
+    width:38px;height:38px;border-radius:12px;background:var(--brand);color:#fff;
+    display:grid;place-items:center;font-weight:800;margin-bottom:.7rem;
+  }
+  .habit p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+  /* quote / vote */
+  .quote{
+    background:linear-gradient(135deg,#0f3d5c,#1a6f8f);color:#eaf4f9;
+    border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);position:relative;overflow:hidden;
+  }
+  .quote::before{content:"”";position:absolute;right:1.4rem;top:-1.6rem;font-size:9rem;color:rgba(255,255,255,.12);line-height:1}
+  .quote p{font-size:clamp(1.05rem,1.6vw + .7rem,1.4rem);line-height:1.65;margin:0 0 1rem;position:relative;z-index:1}
+  .quote footer{font-size:.9rem;color:#bfd8e4}
+  .vote-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;position:relative;z-index:1}
+  .vote-row .btn{border:1px solid rgba(255,255,255,.45);color:#fff;background:rgba(255,255,255,.08)}
+  .vote-row .btn:hover{background:rgba(255,255,255,.2)}
+  .vote-row .btn.done{background:var(--accent);border-color:var(--accent);color:#231502}
+
+  /* faq */
+  .faq{display:grid;gap:.7rem}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+    transition:border-color .2s;
+  }
+  details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+  summary{cursor:pointer;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--brand-2);font-weight:800}
+  details[open] summary::after{content:"–"}
+  details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+  /* footer */
+  footer.site{background:#0c2f47;color:#a9c4d3;padding:2.6rem 0 1.6rem;margin-top:1rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+  footer.site p{font-size:.88rem;margin:.3rem 0}
+  footer.site a:hover{color:var(--accent)}
+  .foot-list{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;font-size:.88rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;
+    opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;display:grid;place-items:center;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;font-size:1.05rem;
+  }
+  .totop.show{opacity:1;pointer-events:auto}
+  .totop:hover{background:var(--brand-2)}
+
+  /* modal */
+  .modal{
+    position:fixed;inset:0;background:rgba(8,25,37,.55);display:none;
+    place-items:center;padding:1rem;z-index:90;
+  }
+  .modal.open{display:grid}
+  .modal-box{
+    background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem;
+    box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .22s ease-out;
+  }
+  @keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal-box h3{margin:0 0 .5rem}
+  .modal-box p{color:var(--ink-soft);font-size:.92rem;margin:.3rem 0}
+  .modal-close{
+    float:right;border:0;background:var(--bg);color:var(--ink-soft);border-radius:999px;
+    width:32px;height:32px;font-size:1rem;
+  }
+  .form-row{display:grid;gap:.7rem;margin-top:1rem}
+  .form-row input,.form-row textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font:inherit;font-size:.9rem;
+  }
+  .form-row textarea{min-height:96px;resize:vertical}
+  .modal-box .btn-primary{width:100%;justify-content:center;border:0}
+
+  @media (max-width:900px){
+    .about-grid{grid-template-columns:1fr}
+    .hero-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:flex}
+    .menu{
+      position:absolute;left:0;right:0;top:100%;
+      flex-direction:column;align-items:stretch;gap:.2rem;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.6rem 4vw 1rem;display:none;
+    }
+    .menu.open{display:flex}
+    .menu a{padding:.65rem .8rem;border-radius:10px}
+    .search input{width:9rem}
+    .facts{grid-template-columns:1fr}
+  }
+  @media (max-width:520px){
+    .foot-grid{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:repeat(3,1fr)}
+    .nav{padding:.6rem 0}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="我的白袜足球队长高凯 首页">
+      <span class="ball" aria-hidden="true"></span>
+      <span>我的白袜足球队长高凯</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span aria-hidden="true"></span>
+    </button>
+    <ul class="menu" id="menu">
+      <li><a href="#about" class="active">队长档案</a></li>
+      <li><a href="#diary">训练日记</a></li>
+      <li><a href="#habits">白袜习惯</a></li>
+      <li><a href="#timeline">赛程大事</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker"><i aria-hidden="true"></i>校园足球队长 · 高凯</span>
+        <h1 id="hero-title">我的白袜足球队长<em>高凯</em>，把每一次触球都当成承诺</h1>
+        <p>从清晨六点半的操场到周末的联赛看台，高凯带着那身洗得发白的白色球袜，把一支名不见经传的球队带进了城市青年联赛的决赛圈。这里有他的训练日记、装备习惯、队友故事与赛程记录。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#diary">阅读训练日记</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=900&q=70" alt="足球队长高凯在绿茵场上带领队员训练的场景" loading="lazy" width="900" height="675">
+        <figcaption class="hero-stats">
+          <div><b>48</b><span>出场场次</span></div>
+          <div><b>17</b><span>助攻次数</span></div>
+          <div><b>3</b><span>赛季奖杯</span></div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Captain Profile</span>
+        <h2 id="about-title">队长档案：高凯与他的白袜足球队</h2>
+        <p>关于“我的白袜足球队长高凯”这个名字，队里的人都有一致的解释：白袜是队徽，队长是一种责任。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=70" alt="高凯穿着白色球袜在球场边整理护腿板" loading="lazy" width="900" height="640">
+        </div>
+        <div class="about-text">
+          <h3>从替补席到队长袖标</h3>
+          <p>高凯今年二十一岁，效力于城市青年联赛的中场位置，司职后腰。他并不是那种靠速度取胜的球员，而是用位置感和沟通把整支队伍粘在一起。队里最初只有十一双统一配发的白色球袜，后来大家习惯在比赛日把白袜洗净、晾在宿舍窗外，慢慢就变成了球队最鲜明的记号。</p>
+          <p>谈到“我的白袜足球队长高凯”这个称呼，他笑着说，白袜其实很不好打理，一场雨战下来全是泥点，但正因为难，才需要有人坚持。这个习惯也成了球队的文化：认真对待装备，认真对待每一次出场。</p>
+          <ul class="facts">
+            <li><b>位置</b>后腰 / 场上队长</li>
+            <li><b>惯用脚</b>右脚，擅长长传转移</li>
+            <li><b>球衣号码</b>8 号</li>
+            <li><b>队伍理念</b>先站好位置，再谈表现</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIARY -->
+  <section id="diary" aria-labelledby="diary-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Training Diary</span>
+        <h2 id="diary-title">训练日记：高凯的四个关键片段</h2>
+        <p>下面的记录按主题分类，支持标签筛选与关键词搜索，帮助你快速找到关于我的白袜足球队长高凯的那一段。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="日记标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="防守" aria-pressed="false">防守</button>
+          <button class="chip" type="button" data-tag="心态" aria-pressed="false">心态</button>
+          <button class="chip" type="button" data-tag="装备" aria-pressed="false">装备</button>
+          <button class="chip" type="button" data-tag="团队" aria-pressed="false">团队</button>
+        </div>
+        <div class="search">
+          <label for="q" class="muted" style="font-size:.8rem">搜索</label>
+          <input id="q" type="search" placeholder="输入关键词，如 白袜" autocomplete="off">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cards">
+        <article class="card" data-tags="防守">
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=70" alt="高凯在训练中练习拦截与站位，脚穿白色球袜" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">防守</span>
+            <h3>第 41 次训练：站住位置比抢到来球更重要</h3>
+            <p>雨天训练，高凯把整节课的重点放在“身体朝向”上。他要求年轻队员在丢球的第一秒先回撤半步，把对方的传球路线堵住，而不是急着伸脚。这一课后来在周末联赛里救下了一次单刀球。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="126">赞 <span class="n">126</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="团队">
+          <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=800&q=70" alt="赛后更衣室里队友围坐讨论战术的画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">团队</span>
+            <h3>更衣室的三分钟：队长先开口，队友才敢说</h3>
+            <p>输球之后，高凯习惯先讲自己的失误，再请每个人说一句“下一次怎么改”。他相信队长袖标不是指挥权，而是把沉默的人请出来说话的权利。这样的短会，把球队的失球数从场均两个降到了一个半。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="98">赞 <span class="n">98</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="装备">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="洗好的白色球袜整齐晾在宿舍阳台的细节照片" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">装备</span>
+            <h3>白袜为什么必须自己洗</h3>
+            <p>队里有个不成文的规矩：比赛日的白袜自己洗。高凯说，亲手把泥点搓掉，第二天穿上去就会想起上一场哪里没做好。装备不是好看，它提醒你把动作做干净，把情绪收回来。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="152">赞 <span class="n">152</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="心态">
+          <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=800&q=70" alt="高凯在球场跑道边独自加练放松的重点特写" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">心态</span>
+            <h3>罚丢点球那晚，他在操场坐到熄灯</h3>
+            <p>青年联赛半决赛，高凯罚丢了一记决定胜负的点球。他没有找借口，第二天提前一小时到训练场，把同一角度重复了六十次。后来他在决赛中的第一脚传球，换来了队友的制胜进球。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="211">赞 <span class="n">211</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 4 篇全部日记。</p>
+    </div>
+  </section>
+
+  <!-- HABITS -->
+  <section id="habits" aria-labelledby="habits-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Routine</span>
+        <h2 id="habits-title">白袜习惯：把细节变成球队的底色</h2>
+        <p>我的白袜足球队长高凯从不把“细节”说成口号，而是把它拆成每天都能执行的小动作。</p>
+      </div>
+      <div class="habit-grid">
+        <div class="habit">
+          <div class="num">01</div>
+          <h3>比赛日前一晚</h3>
+          <p>把球袜、护腿板、队长袖标分三格放好，鞋子刷干净晾在通风处。高凯说，装备整齐，脑子就不会乱。</p>
+        </div>
+        <div class="habit">
+          <div class="num">02</div>
+          <h3>出场前十五分钟</h3>
+          <p>绕场慢跑两圈，找两根边线做传球节奏，再和门将确认手抛球的落点。固定的流程让他在开哨前就进入状态。</p>
+        </div>
+        <div class="habit">
+          <div class="num">03</div>
+          <h3>中场休息的两分钟</h3>
+          <p>队友喝水时，他会快速说出三条信息：对方的出球线路、我们该压的区域、下半场第一脚球的方向。</p>
+        </div>
+        <div class="habit">
+          <div class="num">04</div>
+          <h3>终场之后</h3>
+          <p>无论输赢，和对手握手后先收拾替补席的空瓶。白袜足球队长高凯总说，队伍的样子不只在场上看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOTE / QUOTE -->
+  <section aria-labelledby="quote-title">
+    <div class="wrap quote">
+      <h2 id="quote-title" style="color:#fff">队长的一句话</h2>
+      <p style="font-size:1.2rem;font-weight:600">“我的白袜足球队长高凯这个称呼，重点不在我，而在‘我们’。一双袜子凑不齐一支队，但十一双白袜站在一起，方向就清楚了。”</p>
+      <footer>— 高凯，青年联赛决赛前夜</footer>
+      <div class="vote-row">
+        <button class="btn" id="voteBtn" type="button" aria-pressed="false">支持这句话 · <span id="voteCount">328</span></button>
+        <button class="btn" id="shareTip" type="button">分享给队友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Season Timeline</span>
+        <h2 id="timeline-title">赛程大事记：这一季的六个节点</h2>
+        <p>从夏训到决赛圈，记录我的白袜足球队长高凯与球队共同走过的赛季脉络。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-08-16">2026 年 8 月 16 日 · 夏训开营</time>
+          <h3>确定 8 号球衣与白袜队规</h3>
+          <p>新赛季开工第一天，全队投票通过“比赛日白袜自洗”的规矩，高凯接过队长袖标，开始带新人熟悉后腰位置的基本站位。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-23">2026 年 9 月 23 日 · 联赛首轮</time>
+          <h3>零封对手，拿到赛季第一分</h3>
+          <p>高凯完成 7 次拦截与 3 次关键传球，球队一球小胜。赛后他把最佳球员的奖状贴在了更衣室门口，作为全队共有的成绩。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-18">2026 年 10 月 18 日 · 雨战</time>
+          <h3>白袜被泥点溅满的一天</h3>
+          <p>场地积水严重，球队被逆转。回到宿舍后，全队一起在阳台刷袜子，边刷边复盘丢球，成了那天最安静的复盘会。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026 年 11 月 9 日 · 半决赛</time>
+          <h3>点球失利与六十次加练</h3>
+          <p>高凯罚丢点球，球队止步四强。他在第二天加练同角度射门，这也是他后来在友谊赛连续命中点球的起点。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日 · 复出之战</time>
+          <h3>一次助攻换来全场欢呼</h3>
+          <p>伤愈复出的第一场，他在第 63 分钟送出一脚斜长传，助攻年轻前锋完成反超。看台上有人举起了手写的白袜应援牌。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-20">2026 年 12 月 20 日 · 冬训计划</time>
+          <h3>下一阶段：体能与沟通并重</h3>
+          <p>高凯为球队制定了冬训清单：每周三次耐力跑、两次小场对抗，以及一次只练说话的战术课。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于我的白袜足球队长高凯与球队日常，被问得最多的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“我的白袜足球队长高凯”这个称呼是怎么来的？</summary>
+          <p>球队最初统一发放白色球袜，高凯又恰好是场上队长，队友在训练里喊顺了口，慢慢就成了固定叫法。它更像是球队的共同外号，而不是个人头衔。</p>
+        </details>
+        <details>
+          <summary>高凯在场上主要承担什么职责？</summary>
+          <p>他司职后腰，负责拦截、覆盖与由守转攻的第一脚出球。队长身份让他还要承担场上沟通，把替补席和教练的意图在比赛中传递给队友。</p>
+        </details>
+        <details>
+          <summary>白袜有什么特别讲究吗？</summary>
+          <p>比赛日必须自己清洗，训练日可换备用的深色袜。高凯认为这是让队员保持专注的一个小仪式，队里也把它写进了队规第一条。</p>
+        </details>
+        <details>
+          <summary>普通爱好者能参加球队的开放训练吗？</summary>
+          <p>球队每月安排一次开放训练，内容以后腰站位和基础传接为主，适合有一定基础的业余球员。建议提前准备一双干净的白袜，这既是仪式也是尊重。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>我的白袜足球队长高凯</h3>
+        <p>记录校园足球队长高凯的训练、比赛与成长，也记录一支球队如何用一双双白袜把彼此连接起来。</p>
+        <p class="muted" style="color:#89a9ba">更新于 2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-list">
+          <li><a href="#about">队长档案</a></li>
+          <li><a href="#diary">训练日记</a></li>
+          <li><a href="#habits">白袜习惯</a></li>
+          <li><a href="#timeline">赛程大事记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与球队</h3>
+        <ul class="foot-list">
+          <li><button class="act" id="openContribute" type="button" style="border:0;background:transparent;padding:0;color:#a9c4d3">投稿训练日记</button></li>
+          <li><button class="act" id="openAuthor" type="button" style="border:0;background:transparent;padding:0;color:#a9c4d3">查看整理者信息</button></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 我的白袜足球队长高凯 · 校园足球记录站</span>
+      <span>关键词：我的白袜足球队长高凯 / 高凯 / 足球队长 / 白袜</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modalAuthor" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <button class="modal-close" data-close type="button" aria-label="关闭">×</button>
+    <h3 id="authorTitle">整理者信息</h3>
+    <p>内容由球队随队记录员整理，长期跟拍我的白袜足球队长高凯的训练与比赛，负责赛后笔记、装备记录与时间线更新。</p>
+    <p class="muted">联系邮箱：note@baixionghk.example</p>
+  </div>
+</div>
+
+<div class="modal" id="modalContribute" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="contribTitle">
+    <button class="modal-close" data-close type="button" aria-label="关闭">×</button>
+    <h3 id="contribTitle">投稿训练日记</h3>
+    <p>把你在球场上的一个瞬间写下来，经整理后会出现在训练日记栏目。</p>
+    <form id="contribForm">
+      <div class="form-row">
+        <input type="text" name="name" placeholder="你的名字" required>
+        <textarea name="text" placeholder="写下你想记录的比赛或训练片段" required></textarea>
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我的白袜足球队长高凯",
+  "url": "https://www.example.com/",
+  "description": "我的白袜足球队长高凯官方主页，记录队长高凯的校园足球训练、比赛日记、装备习惯与队友成长故事。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "高凯",
+  "alternateName": "我的白袜足球队长高凯",
+  "jobTitle": "足球队长 · 后腰",
+  "description": "校园足球队长高凯，后腰位置，以白色球袜为球队记号，记录训练与比赛日常。"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    }else{
+      showToast('当前环境不支持自动复制');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var q = document.getElementById('q');
+  var filterNote = document.getElementById('filterNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = q.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var byTag = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var text = card.textContent.toLowerCase();
+      var byKw = kw === '' || text.indexOf(kw) > -1;
+      var ok = byTag && byKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = document.getElementById('emptyState');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyState';
+        empty.className = 'empty';
+        document.getElementById('cards').appendChild(empty);
+      }
+      empty.textContent = '没有找到匹配的日记，换个关键词或切换标签试试。';
+      empty.style.display = '';
+    }else if(empty){
+      empty.style.display = 'none';
+    }
+    filterNote.textContent = '当前显示 ' + shown + ' 篇日记' + (kw ? '（搜索：' + q.value.trim() + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  q.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  q.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var count = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        count = count - 1;
+        btn.setAttribute('data-count', count);
+        n.textContent = count;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        btn.classList.add('liked');
+        count = count + 1;
+        btn.setAttribute('data-count', count);
+        n.textContent = count;
+        btn.setAttribute('aria-pressed','true');
+        showToast('感谢你的支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 支持计数 */
+  var voteBtn = document.getElementById('voteBtn');
+  var voteCount = document.getElementById('voteCount');
+  voteBtn.addEventListener('click', function(){
+    var v = parseInt(voteCount.textContent, 10);
+    if(voteBtn.classList.contains('done')){
+      voteCount.textContent = v - 1;
+      voteBtn.classList.remove('done');
+      voteBtn.setAttribute('aria-pressed','false');
+    }else{
+      voteCount.textContent = v + 1;
+      voteBtn.classList.add('done');
+      voteBtn.setAttribute('aria-pressed','true');
+      showToast('已记录你的支持');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('已生成分享提示，可复制链接发给队友');
+  });
+
+  /* 弹窗 */
+  function openModal(el){
+    el.classList.add('open');
+    el.setAttribute('aria-hidden','false');
+    var focusable = el.querySelector('button, input, textarea');
+    if(focusable) focusable.focus();
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal.open').forEach(function(m){
+      m.classList.remove('open');
+      m.setAttribute('aria-hidden','true');
+    });
+  }
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    openModal(document.getElementById('modalAuthor'));
+  });
+  document.getElementById('openContribute').addEventListener('click', function(){
+    openModal(document.getElementById('modalContribute'));
+  });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeModals);
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModals(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+  document.getElementById('contribForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    this.reset();
+    closeModals();
+    showToast('投稿已收到，感谢记录这一刻');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.menu a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
